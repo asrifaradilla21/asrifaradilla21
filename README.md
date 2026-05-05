@@ -9,8 +9,8 @@
   </a>
 </div>
 
-*🌱 I’m currently learning Software Engineering with goals to make various fan projects
-*⚡ Fun fact: Jellyfish are not actually fish, but invertebrates that use stinging tentacles to catch food and have a sleep-like state
+*  🌱 I’m currently learning Software Engineering with goals to make various fan projects
+*  ⚡ Fun fact: Jellyfish are not actually fish, but invertebrates that use stinging tentacles to catch food and have a sleep-like state
 <!--
 **asrifaradilla21/asrifaradilla21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
